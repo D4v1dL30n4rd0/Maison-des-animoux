@@ -1,0 +1,324 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Encabezado ===== */
+header {
+  background: #4caf50;
+  color: white;
+  padding: 20px 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+header button {
+  background: white;
+  border: none;
+  color: #4caf50;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background: #f1f1f1;
+}
+
+/* ===== Navegación ===== */
+nav {
+  background: #388e3c;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+/* ===== Contenedor principal ===== */
+main {
+  flex: 1;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== Tarjetas ===== */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 12px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.card button {
+  background: #4caf50;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.card button:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}
+
+/* ===== Formularios ===== */
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  max-width: 500px;
+  margin: 25px auto;
+  transition: background 0.3s, color 0.3s;
+}
+
+form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: border 0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background: #388e3c;
+  transform: scale(1.02);
+}
+
+/* ===== Panel de administración ===== */
+.admin-container {
+  display: grid;
+  gap: 30px;
+}
+
+.admin-section {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  transition: background 0.3s, color 0.3s;
+}
+
+.admin-section h2 {
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+/* ===== Pie de página ===== */
+footer {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+/* ===== Modo oscuro ===== */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode header {
+  background: #1b5e20;
+}
+
+body.dark-mode nav {
+  background: #2e7d32;
+}
+
+body.dark-mode .card,
+body.dark-mode form,
+body.dark-mode .admin-section {
+  background: #1e1e1e;
+  color: #e0e0e0;
+  box-shadow: 0px 4px 15px rgba(255,255,255,0.05);
+}
+
+body.dark-mode footer {
+  background: #1b5e20;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background: #222;
+  color: #eee;
+  border: 1px solid #555;
+}
+
+/* ===== Login mejorado ===== */
+.login-page {
+  background: url("https://images.unsplash.com/photo-1619983081655-6fba52f07bcb?auto=format&fit=crop&w=1600&q=80") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: rgba(255,255,255,0.95);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.login-header .logo {
+  width: 70px;
+  margin-bottom: 12px;
+}
+
+.login-container h2 {
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.login-container p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.login-container label {
+  display: block;
+  text-align: left;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+.login-container input,
+.login-container select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.login-container button:hover {
+  background: #388e3c;
+  transform: scale(1.02);
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
