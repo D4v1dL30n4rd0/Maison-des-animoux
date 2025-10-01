@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison des Animoux - Administrador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+  <header>
+    <h1>🐾 Panel Administrador</h1>
+    <button id="toggleDark">🌙/☀️</button>
+  </header>
+
+  <nav>
+    <a href="cliente.html">Clientes</a>
+    <a href="rescatador.html">Rescatadores</a>
+    <a href="admin.html" class="active">Administrador</a>
+    <a href="index.html">Cerrar Sesión</a>
+  </nav>
+
+  <main class="admin-container">
+    <section class="admin-section">
+      <h2>🐾 Animales Registrados</h2>
+      <div id="adminAnimales"></div>
+    </section>
+
+    <section class="admin-section">
+      <h2>👥 Clientes Registrados</h2>
+      <div id="adminClientes"></div>
+    </section>
+
+    <section class="admin-section">
+      <h2>💰 Donaciones</h2>
+      <div id="adminDonaciones"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
